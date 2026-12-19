@@ -494,27 +494,27 @@
             sensor-bindings = <&re_kp C_VOL_DN C_VOL_UP>;
         };
 
-        // 4  Mac Jump Desktop の FUNCTION
+        // 4  Mac Jump Desktop の FUNCTION（中身は FUNCTION_DIRECT と同じ。REMOTE から入る）
 
         FUNCTION {
             bindings = <
-&kp F1    &kp F2   &kp F3   &kp F4   &kp F5                    &kp BSPC  &kp PG_UP  &kp HOME  &kp RC(LS(J))  &mo META
-&kp F6    &kp F7   &kp F8   &kp F9   &kp F10                   &kp LEFT  &kp DOWN   &kp UP    &kp RIGHT  &kp RC(LS(SEMI))
-&kp BSPC  &kp DEL  &kp ESC  &kp F11  &kp F12                   &kp END   &kp PG_DN  &trans    &trans    &trans
-&trans    &trans   &trans   &trans   &trans   &trans  &kp RET  &trans               &trans    &trans     &trans
+&kp F1    &kp F2   &kp F3   &kp F4   &kp F5                    &kp LA(LEFT)  &kp PG_DN   &kp PG_UP     &kp LA(RIGHT)  &none
+&kp F6    &kp F7   &kp F8   &kp F9   &kp F10                   &kp LEFT      &kp DOWN    &kp UP        &kp RIGHT      &none
+&kp BSPC  &kp DEL  &kp ESC  &kp F11  &kp F12                   &kp LG(LEFT)  &kp LG(UP)  &kp LG(DOWN)  &kp LG(RIGHT)  &trans
+&trans    &trans   &trans   &trans   &trans   &trans  &mo META  &trans               &trans    &trans     &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
         };
 
-        // 5  Mac 直接接続の FUNCTION。英数は LANG2、かなは LANG1
+        // 5  Mac 直接接続の FUNCTION。上段は単語・ページ移動、下段は行頭・ファイル先頭・ファイル末尾・行末
 
         FUNCTION_DIRECT {
             bindings = <
-&kp F1    &kp F2   &kp F3   &kp F4   &kp F5                    &kp BSPC  &kp PG_UP  &kp HOME  &kp LANG1  &mo META
-&kp F6    &kp F7   &kp F8   &kp F9   &kp F10                   &kp LEFT  &kp DOWN   &kp UP    &kp RIGHT  &kp LANG2
-&kp BSPC  &kp DEL  &kp ESC  &kp F11  &kp F12                   &kp END   &kp PG_DN  &trans    &trans    &trans
-&trans    &trans   &trans   &trans   &trans   &trans  &kp RET  &trans               &trans    &trans     &trans
+&kp F1    &kp F2   &kp F3   &kp F4   &kp F5                    &kp LA(LEFT)  &kp PG_DN   &kp PG_UP     &kp LA(RIGHT)  &none
+&kp F6    &kp F7   &kp F8   &kp F9   &kp F10                   &kp LEFT      &kp DOWN    &kp UP        &kp RIGHT      &none
+&kp BSPC  &kp DEL  &kp ESC  &kp F11  &kp F12                   &kp LG(LEFT)  &kp LG(UP)  &kp LG(DOWN)  &kp LG(RIGHT)  &trans
+&trans    &trans   &trans   &trans   &trans   &trans  &mo META  &trans               &trans    &trans     &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -531,7 +531,7 @@
             >;
         };
 
-        // 7  Mac Bluetooth。FUNCTION の P をホールドして入る。Z が Mac、X が Windows
+        // 7  Mac Bluetooth。FUNCTION 中に RET の位置（右親指）をホールドして入る。Z が Mac、X が Windows
 
         META {
             bindings = <
@@ -623,14 +623,14 @@
             >;
         };
 
-        // 15  Windows FUNCTION（= Mac FUNCTION_DIRECT 5）。META だけ WIN_META
+        // 15  Windows FUNCTION（= Mac FUNCTION_DIRECT 5）。単語移動は Ctrl、行頭・行末は Home・End、ファイル先頭・末尾は Ctrl+Home・End。META は WIN_META
 
         win_function_direct {
             bindings = <
-&kp F1    &kp F2   &kp F3   &kp F4   &kp F5                    &kp BSPC  &kp PG_UP  &kp HOME  &kp LANG1  &mo WIN_META
-&kp F6    &kp F7   &kp F8   &kp F9   &kp F10                   &kp LEFT  &kp DOWN   &kp UP    &kp RIGHT  &kp LANG2
-&kp BSPC  &kp DEL  &kp ESC  &kp F11  &kp F12                   &kp END   &kp PG_DN  &trans    &trans    &trans
-&trans    &trans   &trans   &trans   &trans   &trans  &kp RET  &trans               &trans    &trans     &trans
+&kp F1    &kp F2   &kp F3   &kp F4   &kp F5                    &kp LC(LEFT)  &kp PG_DN     &kp PG_UP    &kp LC(RIGHT)  &none
+&kp F6    &kp F7   &kp F8   &kp F9   &kp F10                   &kp LEFT      &kp DOWN      &kp UP       &kp RIGHT      &none
+&kp BSPC  &kp DEL  &kp ESC  &kp F11  &kp F12                   &kp HOME      &kp LC(HOME)  &kp LC(END)  &kp END        &trans
+&trans    &trans   &trans   &trans   &trans   &trans  &mo WIN_META  &trans               &trans    &trans     &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
