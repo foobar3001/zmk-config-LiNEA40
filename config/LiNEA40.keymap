@@ -485,10 +485,10 @@
 
         MARK {
             bindings = <
-&kp N1                   &kp N2                   &kp N3      &kp N4         &kp N5                                 &kp N6               &kp N7       &kp N8      &kp N9             &kp N0
-&kp LS(N1)               &kp LS(N2)               &kp LS(N3)  &kp LS(N4)     &kp LS(N5)                             &kp LS(N6)           &kp LS(N7)   &kp LS(N8)  &kp LS(N9)         &kp LS(N0)
-&kp LBKT                 &kp RBKT                 &kp EQUAL   &kp LS(EQUAL)  &kp SEMI                               &kp GRAVE            &kp LS(SQT)  &kp SQT     &kp BSLH           &kp FSLH
-&mt_brace LCMD LS(LBKT)  &mt_brace LOPT LS(RBKT)  &trans      &trans         &mt LSHFT LS(SEMI)  &kp SPACE  &trans  &mt RSHFT LS(GRAVE)               &trans      &mt ROPT LS(BSLH)  &mt RCMD LS(FSLH)
+&kp N1                   &kp N2                   &kp N3              &kp N4         &kp N5                               &kp N6               &kp N7        &kp N8               &kp N9            &kp N0
+&kp LS(N1)               &kp LS(N2)               &kp LS(N3)          &kp LS(N4)     &kp LS(N5)                           &kp LS(N6)           &kp LS(N7)    &kp LS(N8)           &kp LS(N9)        &kp LS(N0)
+&kp LBKT                 &kp RBKT                 &kp BSLH            &kp EQUAL      &kp SQT                              &kp GRAVE            &kp LS(SEMI)  &kp COMMA            &kp DOT           &kp FSLH
+&mt_brace LCMD LS(LBKT)  &mt_brace LOPT LS(RBKT)  &mt LCTRL LS(BSLH)  &kp LS(EQUAL)  &mt LSHFT LS(SQT)  &kp SEMI  &trans  &mt RSHFT LS(GRAVE)                &mt RCTRL LS(COMMA)  &mt ROPT LS(DOT)  &mt RCMD LS(FSLH)
             >;
 
             sensor-bindings = <&re_kp C_VOL_DN C_VOL_UP>;
@@ -603,10 +603,10 @@
 
         win_mark {
             bindings = <
-&kp N1                    &kp N2                    &kp N3      &kp N4         &kp N5                                 &kp N6               &kp N7       &kp N8      &kp N9              &kp N0
-&kp LS(N1)                &kp LS(N2)                &kp LS(N3)  &kp LS(N4)     &kp LS(N5)                             &kp LS(N6)           &kp LS(N7)   &kp LS(N8)  &kp LS(N9)          &kp LS(N0)
-&kp LBKT                  &kp RBKT                  &kp EQUAL   &kp LS(EQUAL)  &kp SEMI                               &kp GRAVE            &kp LS(SQT)  &kp SQT     &kp BSLH            &kp FSLH
-&mt_brace LCTRL LS(LBKT)  &mt_brace LWIN LS(RBKT)   &trans      &trans         &mt LSHFT LS(SEMI)  &kp SPACE  &trans  &mt RSHFT LS(GRAVE)               &trans      &mt RWIN LS(BSLH)   &mt RCTRL LS(FSLH)
+&kp N1                    &kp N2                   &kp N3             &kp N4         &kp N5                               &kp N6               &kp N7        &kp N8              &kp N9            &kp N0
+&kp LS(N1)                &kp LS(N2)               &kp LS(N3)         &kp LS(N4)     &kp LS(N5)                           &kp LS(N6)           &kp LS(N7)    &kp LS(N8)          &kp LS(N9)        &kp LS(N0)
+&kp LBKT                  &kp RBKT                 &kp BSLH           &kp EQUAL      &kp SQT                              &kp GRAVE            &kp LS(SEMI)  &kp COMMA           &kp DOT           &kp FSLH
+&mt_brace LCTRL LS(LBKT)  &mt_brace LWIN LS(RBKT)  &mt LALT LS(BSLH)  &kp LS(EQUAL)  &mt LSHFT LS(SQT)  &kp SEMI  &trans  &mt RSHFT LS(GRAVE)                &mt RALT LS(COMMA)  &mt RWIN LS(DOT)  &mt RCTRL LS(FSLH)
             >;
 
             sensor-bindings = <&re_kp C_VOL_DN C_VOL_UP>;
